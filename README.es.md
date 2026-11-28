@@ -217,6 +217,7 @@ cd huashu-bird-sticker && git sparse-checkout set data stickers/Strigiformes
 
 ## Quién lo usa
 
+- [Bird Illustrations](https://birdillustrations.com/): una galería en inglés con una página consultable y descargas en PNG transparente para cada especie, además de colecciones de clipart para 98 grupos de aves; cada página cita este repositorio e indica que las imágenes están generadas con IA.
 - [Birdbrain](https://birdbrain.indianbirds.org/), de Sandeep Nanu: un juego gratuito de adivinar aves hecho con estos stickers: tres niveles de dificultad, 10 aves nuevas cada día, «¿Cuál pesa más?», «El intruso» y 100 parejas de especies fáciles de confundir. Un trabajo precioso.
 - [星河 (Xinghe) en Xiaohongshu](https://www.xiaohongshu.com/user/profile/64cb9493000000000b00b307): vídeos de un minuto sobre cantos de aves, casi a diario, ilustrados con estos stickers; el de las 16 aves que te despiertan al amanecer superó los 18 000 «me gusta» en noviembre de 2026.
 - [水杉输入法 MSIME](https://github.com/metasequoiaime/msime): un método de entrada de chino multiplataforma; su diccionario de nombres de aves se genera a partir de `data/species.json`.
