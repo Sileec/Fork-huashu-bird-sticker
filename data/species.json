@@ -1,5 +1,5 @@
 {
- "version": "2.3.9",
+ "version": "2.3.10",
  "taxonomy": "AviList v2026",
  "count": 11011,
  "species": [
@@ -68951,10 +68951,34 @@
    "sticker": {
     "file": "stickers/Galliformes/Phasianidae/Coturnix_coturnix.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/58401593",
+       "author": "Christoph Moning",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/256113295",
+       "author": "Dylan Leonard",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/318408121",
+       "author": "Islam Galymzhanov",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/408610750",
+       "author": "David Kelly",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -125336,31 +125360,31 @@
    "sticker": {
     "file": "stickers/Columbiformes/Columbidae/Columba_trocaz.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": {
      "type": "reference-board",
      "items": [
       {
-       "page": "https://www.inaturalist.org/observations/338605793",
-       "author": "K.P.",
-       "license": "CC BY"
-      },
-      {
        "page": "https://www.inaturalist.org/observations/104659665",
        "author": "Thibaud Aronson",
        "license": "CC BY-SA"
       },
       {
-       "page": "https://www.inaturalist.org/observations/268604815",
-       "author": "Oscar Hopgood",
+       "page": "https://www.inaturalist.org/observations/386914987",
+       "author": "Vsevolod Rudyi",
        "license": "CC BY"
       },
       {
-       "page": "https://www.inaturalist.org/observations/291780554",
-       "author": "famkoe",
-       "license": "CC0 1.0"
+       "page": "https://www.inaturalist.org/observations/108329532",
+       "author": "William Stephens",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/268604815",
+       "author": "Oscar Hopgood",
+       "license": "CC BY"
       }
      ]
     }

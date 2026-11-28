@@ -1,5 +1,14 @@
 # Changelog / 更新记录
 
+## 2.3.10 — 2026-11-28
+
+**2 stickers corrected after reports from users.** / **按用户报错改正了2张贴纸。**
+
+- *Columba trocaz* (Trocaz Pigeon): the side of the neck now shows the fine silvery-white and dark grey scaling of this species, instead of the white neck patch and bright green gloss of the Common Wood Pigeon; darker, bluer grey overall and a more upright stance ([#14](https://github.com/alchaincyf/huashu-bird-sticker/issues/14)). The reference board was also replaced: two of its four photos were too distant or backlit to show the neck pattern. / 长趾鸽：颈侧改为该种细密的银白与深灰鳞状纹，不再是斑尾林鸽那样的白色颈斑和鲜绿光泽；整体更深、更偏蓝灰，站姿更直立。参考板也换了：原来四张里有两张太远或逆光，看不清颈部花纹。
+- *Coturnix coturnix* (Common Quail): sandy buff with soft contrast, and in the male only a narrow dark anchor on the throat, instead of a broad black throat band reaching the sides of the breast and a chestnut breast ([#15](https://github.com/alchaincyf/huashu-bird-sticker/issues/15)). This sticker had been generated from a written description alone; it now has a reference board of four openly licensed photos. / 西鹌鹑：改为沙黄底、对比柔和，雄鸟喉部只有一条窄的深色锚形斑，不再是延伸到胸侧的宽黑喉带和栗红胸。这张原来只凭文字描述生成，现在配了四张开放授权照片组成的参考板。
+
+The new versions passed review and the toe count. / 新版通过了审核和数脚趾。
+
 ## 2.3.9 — 2026-11-21
 
 **2 more corrections from the poster review.** / **海报审核里又改正了2张。**
