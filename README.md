@@ -24,16 +24,19 @@ By [Huashu (花叔)](https://github.com/alchaincyf), from the bird-watching app 
 
 ## Use a sticker in one line
 
-Every sticker is served by the jsDelivr CDN (CORS enabled), so you can put it straight into a page:
+Every sticker is served by the jsDelivr CDN (CORS enabled), so you can put it straight into a page. This repository is larger than the 50 MB that jsDelivr supports for GitHub repositories, so a file occasionally fails with a 403. For a production site, download the stickers you use and host them yourself; otherwise add GitHub's raw file address as a fallback:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="Common Kingfisher" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="Common Kingfisher" width="240">
 ```
 
 To look a bird up by name, load [`data/stickers.json`](data/stickers.json) (2.7 MB: scientific, English and Chinese name, file path and the species page on birdalbum.com for each species; the 91 subspecies stickers are listed under `forms` in `data/species.json`). Names in 43 languages are in [`data/names.csv`](data/names.csv).
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // the sticker URL
 ```

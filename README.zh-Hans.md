@@ -22,16 +22,19 @@
 
 ## 一行代码用上
 
-每张贴纸都能直接从jsDelivr CDN加载（已开跨域），放进网页即可：
+每张贴纸都能直接从jsDelivr CDN加载（已开跨域），放进网页即可。本仓库超过了jsDelivr对GitHub仓库支持的50 MB上限，偶尔会有文件返回403。正式上线的网站，建议把用到的贴纸下载下来自己托管；不然就像下面这样，加上GitHub原始文件地址作备用：
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="普通翠鸟" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="普通翠鸟" width="240">
 ```
 
 要按鸟名查贴纸，加载[`data/stickers.json`](data/stickers.json)（2.7 MB，每种一条：学名、英文名、中文名、文件路径和birdalbum.com上的鸟种页；91张亚种贴纸在`data/species.json`的`forms`里）。43种语言的鸟名在[`data/names.csv`](data/names.csv)。
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.zh === "欧亚喜鹊");
 const url = idx.cdn + s.file;  // 贴纸网址
 ```

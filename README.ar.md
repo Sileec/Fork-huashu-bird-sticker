@@ -20,16 +20,19 @@
 
 ## استخدم ملصقًا بسطر واحد
 
-كل الملصقات متاحة عبر شبكة jsDelivr لتوزيع المحتوى (مع تفعيل CORS)، فيمكنك وضعها مباشرة في أي صفحة:
+كل الملصقات متاحة عبر شبكة jsDelivr لتوزيع المحتوى (مع تفعيل CORS)، فيمكنك وضعها مباشرة في أي صفحة. هذا المستودع أكبر من حد 50 ميغابايت الذي يدعمه jsDelivr لمستودعات GitHub، لذلك يفشل تحميل ملف أحيانًا بالخطأ 403. للمواقع المنشورة فعليًا، نزّل الملصقات التي تستخدمها واستضفها بنفسك؛ وإلا فأضف عنوان الملف الخام على GitHub كبديل:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="Common Kingfisher" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="Common Kingfisher" width="240">
 ```
 
 للبحث عن طائر باسمه، حمّل [`data/stickers.json`](data/stickers.json) (2.7 ميغابايت: الاسم العلمي والإنجليزي والصيني ومسار الملف وصفحة النوع على birdalbum.com لكل نوع؛ أما ملصقات الأنواع الفرعية الـ91 فمدرجة تحت `forms` في `data/species.json`). الأسماء بـ43 لغة موجودة في [`data/names.csv`](data/names.csv).
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // رابط الملصق
 ```

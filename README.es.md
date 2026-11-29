@@ -20,16 +20,19 @@ Más de 11 000 especies de aves en 45 órdenes y 249 familias, según [AviList v
 
 ## Usar una pegatina en una línea
 
-Todas las pegatinas se sirven desde la CDN de jsDelivr (con CORS), así que puede ponerlas directamente en una página:
+Todas las pegatinas se sirven desde la CDN de jsDelivr (con CORS), así que puede ponerlas directamente en una página. Este repositorio supera los 50 MB que jsDelivr admite para repositorios de GitHub, así que de vez en cuando un archivo falla con un error 403. Para un sitio en producción, descargue las pegatinas que use y alójelas usted mismo; si no, añada la dirección raw del archivo en GitHub como alternativa:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="Martín pescador común" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="Martín pescador común" width="240">
 ```
 
 Para buscar un ave por su nombre, cargue [`data/stickers.json`](data/stickers.json) (2,7 MB: nombre científico, inglés y chino, ruta del archivo y la página de la especie en birdalbum.com para cada especie; las 91 pegatinas de subespecies figuran en `forms`, dentro de `data/species.json`). Los nombres en 43 idiomas están en [`data/names.csv`](data/names.csv).
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // URL de la pegatina
 ```

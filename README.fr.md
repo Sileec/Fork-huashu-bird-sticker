@@ -20,16 +20,19 @@ Plus de 11 000 espèces d'oiseaux réparties en 45 ordres et 249 familles, d'apr
 
 ## Utiliser un autocollant en une ligne
 
-Chaque autocollant est servi par le CDN jsDelivr (CORS activé) : vous pouvez l’insérer directement dans une page :
+Chaque autocollant est servi par le CDN jsDelivr (CORS activé) : vous pouvez l’insérer directement dans une page. Ce dépôt dépasse les 50 Mo que jsDelivr prend en charge pour les dépôts GitHub : de temps en temps, un fichier échoue avec une erreur 403. Pour un site en production, téléchargez les autocollants utilisés et hébergez-les vous-même ; sinon, ajoutez l’adresse brute du fichier sur GitHub en secours :
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="Martin-pêcheur d’Europe" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="Martin-pêcheur d’Europe" width="240">
 ```
 
 Pour chercher un oiseau par son nom, chargez [`data/stickers.json`](data/stickers.json) (2,7 Mo : nom scientifique, anglais et chinois, chemin du fichier et page de l’espèce sur birdalbum.com pour chaque espèce ; les 91 autocollants de sous-espèces sont listés sous `forms` dans `data/species.json`). Les noms en 43 langues sont dans [`data/names.csv`](data/names.csv).
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // URL de l’autocollant
 ```

@@ -20,16 +20,19 @@
 
 ## Einen Sticker mit einer Zeile einbinden
 
-Jeder Sticker wird über das jsDelivr-CDN ausgeliefert (mit CORS), Sie können ihn also direkt in eine Seite setzen:
+Jeder Sticker wird über das jsDelivr-CDN ausgeliefert (mit CORS), Sie können ihn also direkt in eine Seite setzen. Dieses Repository ist größer als die 50 MB, die jsDelivr für GitHub-Repositories unterstützt, daher schlägt gelegentlich eine Datei mit 403 fehl. Für eine produktive Website laden Sie die verwendeten Sticker herunter und hosten sie selbst; andernfalls geben Sie die Raw-Adresse auf GitHub als Ausweichquelle an:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="Eisvogel" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="Eisvogel" width="240">
 ```
 
 Um einen Vogel nach Namen zu finden, laden Sie [`data/stickers.json`](data/stickers.json) (2,7 MB: wissenschaftlicher, englischer und chinesischer Name, Dateipfad und die Artseite auf birdalbum.com für jede Art; die 91 Unterarten-Sticker stehen unter `forms` in `data/species.json`). Namen in 43 Sprachen stehen in [`data/names.csv`](data/names.csv).
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // Sticker-URL
 ```

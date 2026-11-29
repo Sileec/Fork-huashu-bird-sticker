@@ -20,16 +20,19 @@
 
 ## 한 줄로 쓰기
 
-모든 스티커는 jsDelivr CDN에서 바로 불러올 수 있습니다(CORS 허용). 페이지에 그대로 넣으면 됩니다:
+모든 스티커는 jsDelivr CDN에서 바로 불러올 수 있습니다(CORS 허용). 페이지에 그대로 넣으면 됩니다. 이 저장소는 jsDelivr가 GitHub 저장소에 지원하는 50 MB를 넘기 때문에 가끔 파일이 403 오류로 실패합니다. 실서비스 사이트라면 사용하는 스티커를 내려받아 직접 호스팅하세요. 그렇지 않다면 아래처럼 GitHub raw 파일 주소를 예비로 지정하세요:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="물총새" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="물총새" width="240">
 ```
 
 이름으로 스티커를 찾으려면 [`data/stickers.json`](data/stickers.json)을 불러오세요(2.7 MB. 각 종의 학명, 영어명, 중국어명, 파일 경로, birdalbum.com 종 페이지. 아종 스티커 91장은 `data/species.json`의 `forms`에 있습니다). 43개 언어의 이름은 [`data/names.csv`](data/names.csv)에 있습니다.
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // 스티커 URL
 ```

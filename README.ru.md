@@ -20,16 +20,19 @@
 
 ## Стикер одной строкой
 
-Все стикеры раздаются через CDN jsDelivr (CORS включён), их можно сразу вставить на страницу:
+Все стикеры раздаются через CDN jsDelivr (CORS включён), их можно сразу вставить на страницу. Репозиторий больше 50 МБ, которые jsDelivr поддерживает для репозиториев GitHub, поэтому иногда файл отдаётся с ошибкой 403. Для рабочего сайта скачайте нужные стикеры и разместите их у себя; иначе добавьте адрес raw-файла на GitHub как запасной:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="Обыкновенный зимородок" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="Обыкновенный зимородок" width="240">
 ```
 
 Чтобы найти птицу по названию, загрузите [`data/stickers.json`](data/stickers.json) (2,7 МБ: научное, английское и китайское название, путь к файлу и страница вида на birdalbum.com для каждого вида; 91 стикер подвидов указан в `forms` в файле `data/species.json`). Названия на 43 языках — в [`data/names.csv`](data/names.csv).
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // адрес стикера
 ```

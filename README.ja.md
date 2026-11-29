@@ -20,16 +20,19 @@
 
 ## 1行で使う
 
-ステッカーはすべてjsDelivr CDNから直接読み込めます（CORS対応）。そのままページに貼れます：
+ステッカーはすべてjsDelivr CDNから直接読み込めます（CORS対応）。そのままページに貼れます。このリポジトリはjsDelivrがGitHubリポジトリに対応する上限の50 MBを超えているため、ときどきファイルが403で失敗します。本番サイトでは使うステッカーをダウンロードして自分でホストしてください。そうでなければ、次のようにGitHubのrawファイルのアドレスを予備に指定します：
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="カワセミ" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="カワセミ" width="240">
 ```
 
 名前でステッカーを探すには[`data/stickers.json`](data/stickers.json)を読み込みます（2.7 MB。各種の学名、英名、中国語名、ファイルパス、birdalbum.comの種ページ。亜種ステッカー91枚は`data/species.json`の`forms`にあります）。43言語の名前は[`data/names.csv`](data/names.csv)にあります。
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // ステッカーのURL
 ```

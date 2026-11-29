@@ -20,16 +20,19 @@ Mais de 11.000 espécies de aves em 45 ordens e 249 famílias, segundo a [AviLis
 
 ## Usar um adesivo em uma linha
 
-Todos os adesivos são servidos pela CDN jsDelivr (com CORS), então você pode colocá-los direto numa página:
+Todos os adesivos são servidos pela CDN jsDelivr (com CORS), então você pode colocá-los direto numa página. Este repositório passa dos 50 MB que o jsDelivr suporta para repositórios do GitHub, por isso de vez em quando um arquivo falha com erro 403. Para um site em produção, baixe os adesivos que usar e hospede-os você mesmo; caso contrário, adicione o endereço raw do arquivo no GitHub como alternativa:
 
 ```html
-<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" alt="Guarda-rios-comum" width="240">
+<img src="https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/stickers/Coraciiformes/Alcedinidae/Alcedo_atthis.webp'" alt="Guarda-rios-comum" width="240">
 ```
 
 Para achar uma ave pelo nome, carregue [`data/stickers.json`](data/stickers.json) (2,7 MB: nome científico, inglês e chinês, caminho do arquivo e a página da espécie em birdalbum.com para cada espécie; os 91 adesivos de subespécies estão em `forms`, em `data/species.json`). Os nomes em 43 idiomas estão em [`data/names.csv`](data/names.csv).
 
 ```js
-const idx = await (await fetch("https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/data/stickers.json")).json();
+const CDN = "https://cdn.jsdelivr.net/gh/alchaincyf/huashu-bird-sticker@main/";
+const RAW = "https://raw.githubusercontent.com/alchaincyf/huashu-bird-sticker/main/";
+const get = p => fetch(CDN + p).then(r => r.ok ? r : Promise.reject()).catch(() => fetch(RAW + p));
+const idx = await (await get("data/stickers.json")).json();
 const s = idx.stickers.find(x => x.en === "Eurasian Magpie");
 const url = idx.cdn + s.file;  // URL do adesivo
 ```
