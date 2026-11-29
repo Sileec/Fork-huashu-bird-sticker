@@ -1,5 +1,20 @@
 # Changelog / 更新记录
 
+## 2.3.11 — 2026-11-29
+
+**18 stickers redrawn against photos.** / **对照照片重画了18张贴纸。**
+
+We went through the 30 most-recorded species (over 100,000 GBIF occurrences each) whose stickers had been generated from a written description alone. Each got a reference board of four openly licensed photos, and its sticker was reviewed against it. 21 fell short; 18 of them were redrawn with the board and passed review and the toe count. The other 9 matched the photos and were left as they are, still with `"reference": null` since they were not drawn from the board. 3 redraws did not pass yet and keep their current stickers. / 我们检查了贴纸当初只凭文字描述生成、GBIF记录各超过10万条的30种最常见的鸟。每种配了四张开放授权照片组成的参考板，拿原贴纸对照审核：21张不过线，其中18张带着参考板重画，通过了审核和数脚趾。另外9张与照片相符，保持原样，因为不是照参考板画的，`reference`仍是`null`。还有3张重画没过线，暂时沿用原图。
+
+- *Lanius borealis* (Northern Shrike): narrower black mask that no longer wraps over the eye, and no white bar across the wing coverts. / 灰伯劳：黑眼罩收窄，不再包住眼上缘；翼覆羽上不再有白色横带。
+- *Menura novaehollandiae* (Superb Lyrebird): dark grey throat of the adult male instead of a bright ochre patch. / 华丽琴鸟：成年雄鸟喉部改为暗灰色，不再是鲜赭色喉斑。
+- *Loxia leucoptera* (Two-barred Crossbill): mandible tips now cross sideways instead of opening into two hooks. / 白翅交嘴雀：上下喙尖改为侧向交错，不再张成上下两个钩。
+- *Phylloscopus borealis* (Arctic Warbler): shorter, paler wing bar and a longer primary projection. / 极北柳莺：翼斑更短更淡，初级飞羽伸出更长。
+- *Tringa incana* (Wandering Tattler): breeding-plumage barring now extends to the undertail coverts. / 漂鹬：繁殖羽的横斑一直延伸到尾下覆羽。
+- *Contopus sordidulus* (Western Wood-Pewee): less orange on the lower mandible and a weaker eye-ring. / 西绿霸鹟：下喙的橙黄色收小，眼圈变淡。
+- *Melanocorypha calandra* (Calandra Lark) and *Anthus rufulus* (Paddyfield Pipit): the long, almost straight hind claw. / 草原百灵、田鹨：画出细长、近乎平直的后爪。
+- *Meleagris gallopavo*, *Bonasa umbellus*, *Hypsipetes amaurotis*, *Acrocephalus schoenobaenus*, *Acrocephalus stentoreus*, *Parus monticolus*, *Locustella naevia*, *Falco berigora*, *Aquila chrysaetos*, *Anser fabalis*: feather patterns that had turned into regular grids or comb-like lines, and feet where the toes could not be counted. / 火鸡、披肩榛鸡、栗耳短脚鹎、水蒲苇莺、噪大苇莺、绿背山雀、黑斑蝗莺、褐隼、金雕、豆雁：改正画成规则网格或梳齿的羽纹，以及数不清脚趾的脚。
+
 ## 2.3.10 — 2026-11-28
 
 **2 stickers corrected after reports from users.** / **按用户报错改正了2张贴纸。**
