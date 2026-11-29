@@ -1,5 +1,27 @@
 # Changelog / 更新记录
 
+## 2.3.12 — 2026-11-29
+
+**49 more stickers redrawn against photos.** / **又对照照片重画了49张贴纸。**
+
+We continued with the next 59 species (10,000 to 100,000 GBIF occurrences each) whose stickers had been generated from a written description alone. Each got a reference board of four openly licensed photos of adults from iNaturalist (CC0, CC BY or CC BY-SA), and its sticker was reviewed against it. 4 matched the photos and were left as they are, still with `"reference": null`. 55 fell short; 49 of them were redrawn and passed review against the board and the toe count. 46 of these were drawn with the board and now list it as their reference. Because of a setup error on our side, the other 3 (*Cuculus micropterus*, *Nettapus coromandelianus*, *Onychoprion fuscatus*) were drawn without it; they passed the same review against the board but keep `"reference": null`. The remaining 6 have not passed yet and keep their current stickers. / 接着检查了下一批59种：GBIF记录各在1万到10万条之间，贴纸当初只凭文字描述生成。每种从iNaturalist配了四张开放授权（CC0、CC BY或CC BY-SA）的成鸟照片组成参考板，拿原贴纸对照审核。4张与照片相符，保持原样，`reference`仍是`null`。55张不过线，其中49张重画后通过了对照参考板的审核和数脚趾。这49张里46张是照参考板画的，现在`reference`记为这块参考板；另外3张（四声杜鹃、棉凫、乌燕鸥）因为我们这边的设置错误，画的时候没带上参考板，虽然同样对照参考板审核通过，`reference`仍记为`null`。剩下6张还没过线，暂时沿用原图。
+
+- *Nettapus coromandelianus* (Cotton Pygmy Goose): a short, deep-based bill instead of a long, flat duck bill. / 棉凫：喙改为短而基部高，不再是长扁的鸭嘴。
+- *Anser canagicus* (Emperor Goose): a pinkish-lilac bill instead of a largely orange-yellow one. / 帝雁：喙改为粉紫色，不再大面积橙黄。
+- *Afrotis afraoides* (Northern Black Korhaan): the male's white collar across the upper back, and a brown-barred crown edged in white instead of an almost plain black one. / 白翅黑鸨：补上雄鸟横过上背的白领，头顶改为带白边的褐色细横斑，不再近乎纯黑。
+- *Terpsiphone affinis* (Blyth's Paradise Flycatcher): the face and throat are grey and continuous with the breast, instead of a blue-black hood. / 中南寿带：脸和喉改为与胸部连成一片的灰色，不再是蓝黑色头罩。
+- *Chrysocolaptes guttacristatus* (Greater Flameback): a white throat with separate thin black malar stripes instead of a black throat. / 大金背啄木鸟：上喉改为白底加分开的细黑须纹，不再是一片黑喉。
+- *Campephilus guatemalensis* (Pale-billed Woodpecker): the white stripe now runs down the back. / 淡嘴啄木鸟：白纹沿肩背延伸下去，不再只剩颈后一小段。
+- *Thectocercus acuticaudatus* (Blue-crowned Parakeet): a dull greyish-blue head instead of saturated royal blue. / 蓝冠鹦哥：头部改为暗淡的灰蓝色，不再是高饱和宝蓝色。
+- *Merops persicus* (Blue-cheeked Bee-eater) and *Dicrurus remifer* (Lesser Racket-tailed Drongo): red to dark red-brown iris instead of a brown or blackish one. / 蓝颊蜂虎、小盘尾：虹膜改为红色到暗红褐色，不再是棕褐或近黑。
+- *Aulacorhynchus albivitta* (Southern Emerald Toucanet): a broad black area on the side of the upper mandible, and white limited to the throat. / 白喉巨嘴鸟：上喙侧面画出宽的黑色区域，白色只限喉部。
+- *Celeus elegans* (Chestnut Woodpecker): a blue-grey bare eye-ring and a short ivory bill. / 南美栗啄木鸟：补上蓝灰色裸眼圈，喙改为短厚的象牙色。
+- *Rhipidura aureola* (White-browed Fantail): no white tips on the central tail feathers, with white increasing outward. / 白眉扇尾鹟：中央一对尾羽没有白端，越往外白色越多。
+- *Gallinago hardwickii* (Latham's Snipe): the long tail and tapering rear end. / 拉氏沙锥：恢复长尾和逐渐收尖的后躯。
+- *Calidris subminuta* (Long-toed Stint): the middle toe now longer than the tarsus. / 长趾滨鹬：中趾画得比跗跖长。
+- *Gyps indicus* (Indian Vulture): no raised funnel-shaped nostril, and dark-centred wing coverts. / 印度兀鹫：鼻孔不再画成凸起的漏斗，翼覆羽画出深色羽心。
+- The rest fix feather patterns that had turned into regular grids or comb-like lines, plumage areas such as wing bars and tail tips, and feet where the toes could not be counted. / 其余几张改正了画成规则网格或梳齿的羽纹、翼斑和尾端等羽区，以及数不清脚趾的脚。
+
 ## 2.3.11 — 2026-11-29
 
 **18 stickers redrawn against photos.** / **对照照片重画了18张贴纸。**

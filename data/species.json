@@ -1,5 +1,5 @@
 {
- "version": "2.3.11",
+ "version": "2.3.12",
  "taxonomy": "AviList v2026",
  "count": 11011,
  "species": [
@@ -10652,7 +10652,7 @@
    "sticker": {
     "file": "stickers/Anseriformes/Anatidae/Nettapus_coromandelianus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 80,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": null
@@ -14238,7 +14238,31 @@
     "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/339382952",
+       "author": "Collier Sparks",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/402555002",
+       "author": "liam0066",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/98574308",
+       "author": "Brodie Cass Talbott",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/2557833",
+       "author": "Nigel Voaden",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -54420,10 +54444,34 @@
    "sticker": {
     "file": "stickers/Galliformes/Phasianidae/Dendragapus_fuliginosus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/218239951",
+       "author": "Amelia Tauber",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/7822665",
+       "author": "John Brew",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/129752353",
+       "author": "datadan",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/376665565",
+       "author": "Irina Mitine",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -81977,10 +82025,34 @@
    "sticker": {
     "file": "stickers/Otidiformes/Otididae/Neotis_ludwigii.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/154811053",
+       "author": "Alan Manson",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/154811053",
+       "author": "Alan Manson",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/180477450",
+       "author": "Noeleen du Toit",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/183481070",
+       "author": "Jacobus Retief",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -83561,7 +83633,31 @@
     "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Northern_black_korhaan_(Afrotis_afraoides)_male.jpg",
+       "author": "Charles J. Sharp",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/9287797",
+       "author": "Tony Rebelo",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/244301134",
+       "author": "Rudolph Steenkamp",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/237173952",
+       "author": "Stefan Wolmarans",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -102806,10 +102902,34 @@
    "sticker": {
     "file": "stickers/Cuculiformes/Cuculidae/Cuculus_clamosus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/143540003",
+       "author": "Tom Riggle",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/198579415",
+       "author": "scaup",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/191436456",
+       "author": "Henry de Lange",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/302163080",
+       "author": "alanbedfordshaw",
+       "license": "CC BY-SA"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -103296,7 +103416,7 @@
    "sticker": {
     "file": "stickers/Cuculiformes/Cuculidae/Cuculus_micropterus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
     "reference": null
@@ -196009,10 +196129,34 @@
    "sticker": {
     "file": "stickers/Charadriiformes/Scolopacidae/Gallinago_hardwickii.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/73366814",
+       "author": "Kym Nicolson",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/47242635",
+       "author": "Chris Clarke",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/42131132",
+       "author": "desertnaturalist",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/31658800",
+       "author": "Andrew Allen",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -201993,10 +202137,34 @@
    "sticker": {
     "file": "stickers/Charadriiformes/Scolopacidae/Calidris_subminuta.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/413380494",
+       "author": "Fyodor Pudovikov",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/2469007",
+       "author": "Kim, Hyun-tae",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/235732231",
+       "author": "Jan Ebr & Ivana Ebrová",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Long-toed_Stint_in_Bakkhali_September_2025_by_Tisha_Mukherjee_02.jpg",
+       "author": "Tisha Mukherjee",
+       "license": "CC BY-SA 4.0"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -214229,10 +214397,34 @@
    "sticker": {
     "file": "stickers/Charadriiformes/Laridae/Onychoprion_aleuticus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/28066608",
+       "author": "James M. Maley",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/184353000",
+       "author": "Heng Chian Li",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/382330942",
+       "author": "Rajan Rao",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/256088313",
+       "author": "Dan Vickers",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -238413,10 +238605,34 @@
    "sticker": {
     "file": "stickers/Procellariiformes/Procellariidae/Bulweria_bulwerii.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/300527927",
+       "author": "Daniel Benák",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/184819452",
+       "author": "林孫鋒(Lin Sun Fong)",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/58234691",
+       "author": "Christoph Moning",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/288800600",
+       "author": "Charlotte Kirchner",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -283440,7 +283656,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/196263156",
+       "author": "James Eaton",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/201345370",
+       "author": "egorbirder",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/337925226",
+       "author": "Gerard Chartier",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/139325487",
+       "author": "Wang.QG",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -292839,7 +293079,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/9098762",
+       "author": "anukma",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/303344295",
+       "author": "Ian Dugdale",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/78661094",
+       "author": "ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/134004167",
+       "author": "lunarjade",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -297967,10 +298231,34 @@
    "sticker": {
     "file": "stickers/Apodiformes/Apodidae/Chaetura_meridionalis.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/161145239",
+       "author": "Júlio Castellain",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/187655380",
+       "author": "Enéas V. Gouvêa Junior",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/271594731",
+       "author": "agujaceratops",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/413250336",
+       "author": "Frank Thomas Sautter",
+       "license": "CC0 1.0"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -314182,10 +314470,34 @@
    "sticker": {
     "file": "stickers/Apodiformes/Trochilidae/Colibri_thalassinus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Lesser_violetear_(Colibri_cyanotus)_2.jpg",
+       "author": "Charles J. Sharp",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:067_Lesser_violetear_in_Los_Quetzales_National_Park_Photo_by_Giles_Laurent.jpg",
+       "author": "Giles Laurent",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/164350903",
+       "author": "Don Wellmann",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/334681025",
+       "author": "datadan",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -328922,7 +329234,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Long-tailed_sylph_(Aglaiocercus_kingii_kingii)_male_Cundinamarca_2.jpg",
+       "author": "Charles J. Sharp",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/293425007",
+       "author": "Amber M. King",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/281413115",
+       "author": "Esteban Villa Restrepo",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/258605684",
+       "author": "portioid",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -335350,7 +335686,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/235626523",
+       "author": "Lindolfo Souto",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/70264950",
+       "author": "Pablo H Capovilla",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/258489583",
+       "author": "Tomás Carranza Perales",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/407352818",
+       "author": "Analía Belaus",
+       "license": "CC0 1.0"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -370250,10 +370610,34 @@
    "sticker": {
     "file": "stickers/Strigiformes/Strigidae/Otus_lettia.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/143735482",
+       "author": "Jan Ebr & Ivana Ebrová",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/269571138",
+       "author": "Devin",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/20025555",
+       "author": "Rejoice Gassah",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/339134159",
+       "author": "Huey",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -394925,7 +395309,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Vultures_in_the_nest,_Orchha,_MP,_India_edit.jpg",
+       "author": "Yann (talk)",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Indian_Vulture_in_Jodbeed_Gadhwala_Conservation_Reserve_November_2025_by_Tisha_Mukherjee_05.jpg",
+       "author": "Tisha Mukherjee",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/148755793",
+       "author": "Ben Costamagna",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/151319343",
+       "author": "Pål A. Olsvik",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -446886,10 +447294,34 @@
    "sticker": {
     "file": "stickers/Coraciiformes/Meropidae/Merops_persicus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Blue-cheeked_bee-eater_(Merops_persicus_persicus)_Namibia.jpg",
+       "author": "Charles J. Sharp",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Blue-cheeked_bee-eater_(Merops_persicus_persicus)_Zimbabwe.jpg",
+       "author": "Charles J. Sharp",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Under_Blue-cheeked_Bee-eater_Fumba_Zanzibar_Nov26_A7CR_18074.jpg",
+       "author": "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but please mention me as the author.  I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information.  Please contact me before commercial use.\n\n\n\nPlease do not upload an edited image here without consulting me.  I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/45881468",
+       "author": "Andy Mabbett",
+       "license": "CC BY-SA"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -488081,10 +488513,34 @@
    "sticker": {
     "file": "stickers/Piciformes/Ramphastidae/Aulacorhynchus_albivitta.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/315943921",
+       "author": "Paul Hoekman",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/48889955",
+       "author": "Luis Ángel Niño Barreat",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Grey-throated_toucanet_(Aulacorhynchus_albivitta_griseigularis)_Las_Tangaras.jpg",
+       "author": "Charles J. Sharp",
+       "license": "CC BY-SA 4.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/280147082",
+       "author": "cello caruso-turiello",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -501869,7 +502325,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/330196757",
+       "author": "Andrew Deacon",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/329720048",
+       "author": "Лариса Артемьева",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/179278373",
+       "author": "Joseph Morlan",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/412420578",
+       "author": "Alan Manson",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -504474,10 +504954,34 @@
    "sticker": {
     "file": "stickers/Piciformes/Picidae/Celeus_elegans.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/335769939",
+       "author": "Dan Vickers",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/34389809",
+       "author": "Seig",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/193877575",
+       "author": "hr_dragonfly",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/330146427",
+       "author": "Miguel",
+       "license": "CC BY-SA"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -509376,10 +509880,34 @@
    "sticker": {
     "file": "stickers/Piciformes/Picidae/Campephilus_guatemalensis.webp",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/115509080",
+       "author": "Gonzalo Zepeda Martínez",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/305024101",
+       "author": "Emmett Collins-Sussman",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/125169731",
+       "author": "Javier Hernandez",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/153364154",
+       "author": "Jo Roberts",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -510554,7 +511082,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/296721206",
+       "author": "Rejoice Gassah",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/40766625",
+       "author": "William Stephens",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/261802083",
+       "author": "James M. Maley",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/352744139",
+       "author": "Sandra Keller",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -522805,10 +523357,34 @@
    "sticker": {
     "file": "stickers/Piciformes/Picidae/Veniliornis_affinis.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/336682957",
+       "author": "Miguel",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/179905768",
+       "author": "David F. Belmonte",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/347128102",
+       "author": "Emerson Neves Batista",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/329134102",
+       "author": "Lindolfo Souto",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -533076,10 +533652,34 @@
    "sticker": {
     "file": "stickers/Falconiformes/Falconidae/Falco_rusticolus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/68119068",
+       "author": "Todd Boland",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/228770145",
+       "author": "Syd Cannings",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/304242365",
+       "author": "egorbirder",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/68119068",
+       "author": "Todd Boland",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -558020,7 +558620,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/252514336",
+       "author": "Sol Quipildor",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/252514336",
+       "author": "Sol Quipildor",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/201488607",
+       "author": "Sandra Keller",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/69325523",
+       "author": "María Zeta",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -563636,10 +564260,34 @@
    "sticker": {
     "file": "stickers/Psittaciformes/Psittaculidae/Eclectus_polychloros.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/121879932",
+       "author": "ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/2824013",
+       "author": "Nigel Voaden",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://commons.wikimedia.org/wiki/File:Eclectus_roratus_-_Maroparque_02.jpg",
+       "author": "H. Zell",
+       "license": "CC BY-SA 3.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/189324925",
+       "author": "neotrigonia",
+       "license": "CC0 1.0"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -580969,10 +581617,34 @@
    "sticker": {
     "file": "stickers/Psittaciformes/Psittaculidae/Psitteuteles_porphyrocephalus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/347311004",
+       "author": "Russ Namitz",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/33356933",
+       "author": "Graham Winterflood",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/47876807",
+       "author": "Thomas Nataprawira",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/73596629",
+       "author": "pimelea",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -736721,7 +737393,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/213551070",
+       "author": "Anthony Batista",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/1759962",
+       "author": "Nigel Voaden",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/213551070",
+       "author": "Anthony Batista",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/242373376",
+       "author": "Derek Spencer",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -769105,7 +769801,31 @@
     "reviewScore": 80,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/54226914",
+       "author": "Mati Aristeguieta P.",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/21657328",
+       "author": "Julio Puentes",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/182038462",
+       "author": "Aitor",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/182038462",
+       "author": "Aitor",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -776472,7 +777192,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/189823947",
+       "author": "David Gobbett",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/195262623",
+       "author": "Joshua S. Martin",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/205455813",
+       "author": "ian_mcallan",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/175162728",
+       "author": "Kym Nicolson",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -883851,10 +884595,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Rhipiduridae/Rhipidura_aureola.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/150389420",
+       "author": "avocat",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/33789728",
+       "author": "saydelah",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/238051757",
+       "author": "Philipp Steidle",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/386243590",
+       "author": "Judy Gallagher",
+       "license": "CC BY-SA"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -890447,10 +891215,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Dicruridae/Dicrurus_remifer.webp",
     "kind": "ai-illustration",
-    "reviewScore": 100,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/344408428",
+       "author": "Alen Alex Pathisseril",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/107254632",
+       "author": "Cheongweei Gan",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/351822497",
+       "author": "dhfischer",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/344408428",
+       "author": "Alen Alex Pathisseril",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -895663,10 +896455,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Monarchidae/Terpsiphone_affinis.webp",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/110559772",
+       "author": "Cheongweei Gan",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/394629361",
+       "author": "Rejoice Gassah",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/110559772",
+       "author": "Cheongweei Gan",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/144354844",
+       "author": "Sevin Dee",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -951032,10 +951848,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Paridae/Sylviparus_modestus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/153205828",
+       "author": "Pål A. Olsvik",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/251454265",
+       "author": "egorbirder",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/218661237",
+       "author": "Jim Moore (Maryland)",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/336344540",
+       "author": "Ben Costamagna",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -951169,10 +952009,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Paridae/Melanochlora_sultanea.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/303653744",
+       "author": "Ian Dugdale",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/202250231",
+       "author": "dhfischer",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/303653744",
+       "author": "Ian Dugdale",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/363285714",
+       "author": "Kai Squires",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1000595,10 +1001459,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Acrocephalidae/Iduna_caligata.webp",
     "kind": "ai-illustration",
-    "reviewScore": 90,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/52690215",
+       "author": "Алексей Ябс",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/366413624",
+       "author": "Fyodor Pudovikov",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/177626919",
+       "author": "Tejas M",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/221346901",
+       "author": "Евгений Маринкин",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1012755,10 +1013643,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Locustellidae/Megalurus_palustris.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/44437810",
+       "author": "ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/35269873",
+       "author": "lovelymon lamin",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/303423147",
+       "author": "Ian Dugdale",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/352446594",
+       "author": "Casey Clark G. Sumalinog",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1038278,7 +1039190,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/407353573",
+       "author": "Ian Ballam",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/84276397",
+       "author": "egorbirder",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/263809287",
+       "author": "Don Wellmann",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/260876466",
+       "author": "James M. Maley",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1038515,10 +1039451,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Phylloscopidae/Phylloscopus_griseolus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/122769671",
+       "author": "egorbirder",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/135214149",
+       "author": "Tejas M",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/224159907",
+       "author": "Kudaibergen Amirekul",
+       "license": "CC BY-SA"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/135214149",
+       "author": "Tejas M",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1038649,7 +1039609,31 @@
     "reviewScore": 85,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/228007638",
+       "author": "Tom Field",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/207907690",
+       "author": "James Eaton",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/228007638",
+       "author": "Tom Field",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/263163324",
+       "author": "Tejas M",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1045413,10 +1046397,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Phylloscopidae/Phylloscopus_xanthoschistos.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/185211488",
+       "author": "Jagdish Singh Negi",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/245693363",
+       "author": "Andrew Simon",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/153060587",
+       "author": "Pål A. Olsvik",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/340251427",
+       "author": "Tejas M",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1062955,10 +1063963,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Pycnonotidae/Iole_propinqua.webp",
     "kind": "ai-illustration",
-    "reviewScore": 80,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/342568018",
+       "author": "Dan Vickers",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/351963456",
+       "author": "Johannes Anton Salcher",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/252991465",
+       "author": "Griha Hasanov",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/303071593",
+       "author": "Ian Dugdale",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1117414,10 +1118446,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Leiothrichidae/Heterophasia_pulchella.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 95,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/324858854",
+       "author": "egorbirder",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/416500017",
+       "author": "Sushant More",
+       "license": "CC0 1.0"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/12088471",
+       "author": "desertnaturalist",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/286181767",
+       "author": "Wang.QG",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1134441,10 +1135497,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Sittidae/Sitta_frontalis.webp",
     "kind": "ai-illustration",
-    "reviewScore": 85,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/250458142",
+       "author": "Andrew Lai",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/236541429",
+       "author": "Renjith Jacob Mathews",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/351372339",
+       "author": "Johannes Anton Salcher",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/247590100",
+       "author": "lunarjade",
+       "license": "CC BY"
+      }
+     ]
+    }
    },
    "previous": [
     {
@@ -1275885,10 +1276965,34 @@
    "sticker": {
     "file": "stickers/Passeriformes/Nectariniidae/Cinnyris_cupreus.webp",
     "kind": "ai-illustration",
-    "reviewScore": 95,
+    "reviewScore": 90,
     "meetsQualityBar": true,
     "license": "CC-BY-4.0",
-    "reference": null
+    "reference": {
+     "type": "reference-board",
+     "items": [
+      {
+       "page": "https://www.inaturalist.org/observations/313005970",
+       "author": "avocat",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/313005970",
+       "author": "avocat",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/1132735",
+       "author": "Matt Muir",
+       "license": "CC BY"
+      },
+      {
+       "page": "https://www.inaturalist.org/observations/128436495",
+       "author": "Ricardo Lima",
+       "license": "CC0 1.0"
+      }
+     ]
+    }
    },
    "previous": [
     {
