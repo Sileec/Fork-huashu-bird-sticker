@@ -13,6 +13,7 @@ People who found mistakes and made this collection more accurate. Every correcti
 | [@andrevanreenen91](https://github.com/andrevanreenen91) | Water Pipit's head drawn too large compared with other pipits; Common Quail drawn too dark and contrasty, like a Rain Quail / 水鹨的头比其他鹨画得大；西鹌鹑画得太深、对比太强，像黑胸鹌鹑 | [#11](https://github.com/alchaincyf/huashu-bird-sticker/issues/11), [#15](https://github.com/alchaincyf/huashu-bird-sticker/issues/15) |
 | [@benibalog-rgb](https://github.com/benibalog-rgb) | Great Egret drawn with a black bill and plumes, easy to confuse with Little Egret / 大白鹭画成黑喙带饰羽，容易和白鹭混 | [#13](https://github.com/alchaincyf/huashu-bird-sticker/issues/13) |
 | [@ashw92](https://github.com/ashw92) | Trocaz Pigeon drawn with the white neck patch and green gloss of the Common Wood Pigeon / 长趾鸽画成了斑尾林鸽的白色颈斑和绿色光泽 | [#14](https://github.com/alchaincyf/huashu-bird-sticker/issues/14) |
+| [@nachocab](https://github.com/nachocab) | Boat-billed Flycatcher drawn with a raven-like arched bill and a steep crown; traced to a wrong note in our feature card / 船嘴霸鹟的上喙画得像渡鸦那样整段拱起、额头太陡，根源是我们特征卡里的一句写错了 | [#23](https://github.com/alchaincyf/huashu-bird-sticker/issues/23) |
 
 To join this list, [review a family you know well](../../issues/new?template=family-review.yml) or [report a sticker mistake](../../issues/new?template=sticker-error.yml).
 
