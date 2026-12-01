@@ -1,5 +1,18 @@
 # Changelog / 更新记录
 
+## 2.3.13 — 2026-12-01
+
+**96 more stickers redrawn against photos, including one corrected after a user report.** / **又对照照片重画了96张贴纸，其中一张按用户报错改正。**
+
+We went through the last 297 species whose stickers had been generated from a written description alone; each has fewer than 10,000 GBIF occurrences. Reference photos came from iNaturalist research-grade observations (CC0, CC BY or CC BY-SA first) and Wikimedia Commons Quality images. Where fewer than four photographers had openly licensed photos, we also used CC BY-NC or CC BY-NC-SA photos; the stickers are drawn from these boards rather than copied, and each photo's license is listed in its `reference`. 119 species got a reference board and their stickers were reviewed against it. 7 matched the photos and were left as they are, still with `"reference": null`. 112 fell short. 95 of them were redrawn with the board and passed review against it plus the toe count, and now list the board as their reference (32 of these boards include CC BY-NC photos). 15 have not passed yet and keep their current stickers. Two species newly split in AviList are not yet in our redraw pipeline. For the other 178 species we found no usable photos, so their stickers are unchanged. / 检查了最后297种只凭文字描述生成的贴纸，这些种的GBIF记录都不到1万条。参考照来自iNaturalist研究级观察（优先CC0、CC BY或CC BY-SA）和维基共享资源Quality images；开放授权照片的拍摄者不到4位时，也用了CC BY-NC或CC BY-NC-SA照片。贴纸是照参考板画的，不是复制照片，每张照片的授权都写在`reference`里。119种配上了参考板，拿原贴纸对照审核：7张与照片相符，保持原样，`reference`仍是`null`；112张不过线，其中95张照参考板重画，通过了对照审核和数脚趾，现在`reference`记为这块参考板（其中32块含CC BY-NC照片）。15张还没过线，暂时沿用原图。另有2种是AviList新拆分的种，还没进重画流程。其余178种找不到能用的照片，贴纸不变。
+
+- *Megarynchus pitangua* (Boat-billed Flycatcher): the culmen now slopes gently from the forehead and hooks only near the tip, and the forehead is low, instead of a raven-like arched bill and a steep, rounded crown ([#23](https://github.com/alchaincyf/huashu-bird-sticker/issues/23)). Our trait card had described the bill wrongly; the reference board was also replaced with four clear side views (CC0 and CC BY). / 船嘴霸鹟：上嘴脊从额头平缓下斜，近尖端才下弯成小钩，额顶低平，不再像渡鸦那样整段拱起、额头陡圆（[#23](https://github.com/alchaincyf/huashu-bird-sticker/issues/23)）。原因是我们的特征卡把嘴形写错了；参考板也换成了四张侧面清楚的照片（CC0和CC BY）。
+- *Melozone occipitalis* (Grey-crowned Ground Sparrow): a black throat and a yellow patch on the side of the neck, instead of a white throat with no yellow. / *Melozone occipitalis*：改成黑喉，补上颈侧黄斑，不再是白喉、没有黄斑。
+- *Synthliboramphus wumizusume* (Japanese Murrelet): a white throat instead of a black throat and upper breast. / 冠海雀：喉部改为白色，不再整片黑到上胸。
+- *Cicinnurus regius* (King Bird-of-paradise): the two tail wires now end in green spiral discs. / 王极乐鸟：两根饰尾末端补上绿色螺旋圆盘。
+- *Tesia cyaniventer* (Grey-bellied Tesia): a yellow-green brow and an orange-yellow lower mandible, instead of a creamy brow and an all-black bill. / 灰腹地莺：眉纹改为黄绿色，下喙改为橙黄，不再是乳白眉纹、全黑喙。
+- *Acridotheres burmannicus* (Burmese Myna): a brown iris instead of a bright yellow eye-ring, without the oversized black mask. / 红嘴椋鸟：虹膜改为棕色，不再是亮黄色眼圈，也去掉了过大的黑色面罩。
+
 ## 2.3.12 — 2026-11-29
 
 **49 more stickers redrawn against photos.** / **又对照照片重画了49张贴纸。**

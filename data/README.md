@@ -61,17 +61,17 @@ Notes:
 
 ## Reference photos
 
-Except for 331 generated from a written description alone, each AI sticker was made with one reference photo or with a board of several images. The pages, and the author and license where known, are in `sticker.reference`; the photos themselves are not distributed. By sticker (including `forms`):
+Except for 236 generated from a written description alone, each AI sticker was made with one reference photo or with a board of several images. The pages, and the author and license where known, are in `sticker.reference`; the photos themselves are not distributed. By sticker (including `forms`):
 
 | Reference | Stickers |
 |---|---|
 | Openly licensed photo (CC0, public domain, CC BY, CC BY-SA) | 1,129 |
-| Board of openly licensed images | 5,285 |
+| Board of openly licensed images | 5,348 |
 | Photo under a non-commercial or no-derivatives license (CC BY-NC, -ND, …) | 1,983 |
 | Photo with all rights reserved, or under Macaulay Library terms | 542 |
 | Photo whose license we did not record | 676 |
-| Board mixing images under different terms | 1,156 |
-| Generated from a written description only, without a reference photo (`"reference": null`) | 331 |
+| Board mixing images under different terms | 1,188 |
+| Generated from a written description only, without a reference photo (`"reference": null`) | 236 |
 
 The stickers are newly generated illustrations, not edits of the photos. Whether a drawing made from a photo is bound by that photo's license is not settled law; if it matters for your use, filter on the reference licenses: `sticker.reference.license` for a single photo, `sticker.reference.items[].license` for a board, and treat `"reference": null` and missing licenses separately.
 
